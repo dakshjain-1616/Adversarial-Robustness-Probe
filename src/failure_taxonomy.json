@@ -1,0 +1,46 @@
+{
+  "failure_modes": [
+    {
+      "id": "tokenizer_boundary_sensitivity",
+      "name": "Tokenizer-Boundary Sensitivity",
+      "description": "Model predictions change when character-level perturbations create unexpected tokenizer behavior (e.g., homoglyphs, zero-width characters)",
+      "analogy": "Like a bank's security system that treats 'John Smith' and 'John Sмith' (Cyrillic м) as different people"
+    },
+    {
+      "id": "position_anchored_reasoning",
+      "name": "Position-Anchored Reasoning",
+      "description": "Model relies too heavily on token position rather than semantic content, failing when text is restructured",
+      "analogy": "Like a judge who only reads the first paragraph of a legal brief and ignores the rest"
+    },
+    {
+      "id": "surface_form_dependency",
+      "name": "Surface-Form Dependency",
+      "description": "Model predictions change with synonym substitution or paraphrasing despite preserved semantics",
+      "analogy": "Like a contract that's invalid if you write 'automobile' instead of 'car' even though they mean the same thing"
+    },
+    {
+      "id": "entity_name_sensitivity",
+      "name": "Entity-Name Sensitivity",
+      "description": "Model relies on specific entity names rather than understanding their role in context",
+      "analogy": "Like a recommendation system that only works if you spell 'New York' exactly right, failing on 'NYC' or 'New York City'"
+    },
+    {
+      "id": "prefix_dominance",
+      "name": "Prefix Dominance",
+      "description": "Model predictions overly influenced by text prefix, ignoring later contradictory information",
+      "analogy": "Like a medical diagnosis system that sees 'patient feels great' and ignores 'but has severe chest pain' at the end"
+    },
+    {
+      "id": "pixel_noise_fragility",
+      "name": "Pixel Noise Fragility",
+      "description": "Vision model predictions flip with imperceptible pixel perturbations",
+      "analogy": "Like a facial recognition system that fails when someone wears slightly tinted glasses"
+    },
+    {
+      "id": "semantic_drift_instability",
+      "name": "Semantic Drift Instability",
+      "description": "Model confidence collapses before semantic meaning actually changes",
+      "analogy": "Like a fraud detection system that flags legitimate transactions just because the amount is rounded differently"
+    }
+  ]
+}
